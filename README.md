@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://sowpnil-roy.github.io/Galaxy_Black_Hole/">
+<a href="https://galaxy-black-hole-mixa.netlify.app/">
   <img src="thumb.jpg" alt="Kerr black hole with a glowing accretion disk bent around its shadow" width="100%" />
 </a>
 
@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-Open_the_black_hole-ffc48a?style=for-the-badge&labelColor=04050a)](https://sowpnil-roy.github.io/Galaxy_Black_Hole/)
+[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-Open_the_black_hole-ffc48a?style=for-the-badge&labelColor=04050a)](https://galaxy-black-hole-mixa.netlify.app/)
 
 ![WebGL](https://img.shields.io/badge/WebGL-GLSL_shaders-990000?style=flat-square&logo=webgl&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -59,7 +59,7 @@ The result is the famous look you know from *Interstellar*: a glowing disk of ho
 
 ## 🚀 Try it
 
-**Online:** 👉 **[sowpnil-roy.github.io/Galaxy_Black_Hole](https://sowpnil-roy.github.io/Galaxy_Black_Hole/)**
+**Online:** 👉 **[galaxy-black-hole-mixa.netlify.app](https://galaxy-black-hole-mixa.netlify.app/)**
 
 **Offline:** it's a single self-contained file, so there is nothing to install.
 
